@@ -18,9 +18,7 @@ const Header = () => {
             <a href="#approach" className="text-gray-700 hover:text-purple-600 px-3 py-2 text-sm font-medium transition-colors">
               Approach
             </a>
-            <a href="#pricing" className="text-gray-700 hover:text-purple-600 px-3 py-2 text-sm font-medium transition-colors">
-              Pricing
-            </a>
+
             <a href="#faq" className="text-gray-700 hover:text-purple-600 px-3 py-2 text-sm font-medium transition-colors">
               FAQ
             </a>
@@ -55,9 +53,7 @@ const Header = () => {
             <a href="#approach" className="text-gray-700 hover:text-purple-600 block px-3 py-2 rounded-md text-base font-medium transition-colors">
               Approach
             </a>
-            <a href="#pricing" className="text-gray-700 hover:text-purple-600 block px-3 py-2 rounded-md text-base font-medium transition-colors">
-              Pricing
-            </a>
+
             <a href="#faq" className="text-gray-700 hover:text-purple-600 block px-3 py-2 rounded-md text-base font-medium transition-colors">
               FAQ
             </a>

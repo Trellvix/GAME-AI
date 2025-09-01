@@ -7,11 +7,11 @@ import TechStackSection from "../components/TechStackSection";
 import AICapabilitiesSection from "../components/AICapabilitiesSection";
 import ROICalculatorSection from "../components/ROICalculatorSection";
 import CaseStudySection from "../components/CaseStudySection";
-import PricingSection from "../components/PricingSection";
+
 import FAQSection from "../components/FAQSection";
 import TimelineSection from "../components/TimelineSection";
 import MetricsSection from "../components/MetricsSection";
-import SupportSection from "../components/SupportSection";
+
 import FinalCTASection from "../components/FinalCTASection";
 
 
@@ -28,15 +28,13 @@ const Index = () => {
       <AICapabilitiesSection />
       <ROICalculatorSection />
       <CaseStudySection />
-      <section id="pricing">
-        <PricingSection />
-      </section>
+
       <section id="faq">
         <FAQSection />
       </section>
       <TimelineSection />
       <MetricsSection />
-      <SupportSection />
+
       <section id="contact">
         <FinalCTASection />
       </section>
