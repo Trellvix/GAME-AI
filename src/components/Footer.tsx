@@ -78,11 +78,7 @@ const Footer = () => {
                   About Us
                 </a>
               </li>
-              <li>
-                <a href="#pricing" className="text-gray-300 hover:text-purple-400 transition-colors">
-                  Pricing
-                </a>
-              </li>
+
               <li>
                 <a href="#faq" className="text-gray-300 hover:text-purple-400 transition-colors">
                   FAQ
