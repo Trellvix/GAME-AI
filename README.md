@@ -1,22 +1,18 @@
-# Welcome to your Lovable project
+# GameOps AI - Intelligent Business Automation
 
-## Project info
+Transform your business with custom AI automation systems designed for B2B companies. Eliminate manual work, streamline operations, and scale automatically.
 
-**URL**: https://lovable.dev/projects/c4e4c282-2d82-40e1-a95e-b7edd9f887d4
+## Features
 
-## How can I edit this code?
+- **Custom AI Automation Systems** - Tailored solutions for your specific business needs
+- **4-Week Implementation** - Fast deployment with proven methodology
+- **Enterprise Security** - Bank-level security with SOC 2 compliance
+- **Seamless Integrations** - Works with existing CRM, ERP, and business systems
+- **Proven Results** - 70% average time savings across 200+ implementations
 
-There are several ways of editing your application.
+## Getting Started
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/c4e4c282-2d82-40e1-a95e-b7edd9f887d4) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+This is a React + TypeScript application built with Vite for optimal performance.
 
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
@@ -60,14 +56,22 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
+## Deployment
 
-Simply open [Lovable](https://lovable.dev/projects/c4e4c282-2d82-40e1-a95e-b7edd9f887d4) and click on Share -> Publish.
+This project can be deployed to any static hosting service like Vercel, Netlify, or AWS S3.
 
-## Can I connect a custom domain to my Lovable project?
+### Build for Production
 
-Yes, you can!
+```bash
+npm run build
+```
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+The built files will be in the `dist` directory.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+## Technology Stack
+
+- **Frontend**: React 18 + TypeScript
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **UI Components**: Custom component library
