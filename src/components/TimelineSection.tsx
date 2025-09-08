@@ -99,14 +99,7 @@ const TimelineSection = () => {
             <p className="text-sm text-muted-foreground mb-6">
               Book your discovery call and receive a customized implementation timeline for your project.
             </p>
-            <a 
-              href="https://cal.com/pranav-mahaveer/30min" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="btn-primary"
-            >
-              Start Your Timeline
-            </a>
+
           </div>
         </div>
       </div>

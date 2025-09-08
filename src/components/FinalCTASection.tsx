@@ -1,5 +1,5 @@
 
-import { ArrowRight, Calendar, Download, Clock, Shield, TrendingUp } from "lucide-react";
+import { Clock, Shield, TrendingUp } from "lucide-react";
 
 const FinalCTASection = () => {
   return (
@@ -17,29 +17,7 @@ const FinalCTASection = () => {
               We follow data compliance standards and provide the highest level of data security.
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
-              <a 
-                href="https://cal.com/pranav-mahaveer/30min" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-8 py-4 bg-background text-foreground text-base font-medium rounded-md border shadow-lg hover:shadow-xl transition-all duration-300 group"
-              >
-                <Calendar className="w-5 h-5" />
-                <span>Book Your Free Discovery & Audit Call</span>
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </a>
-              
-              <a 
-                href="https://drive.google.com/drive/folders/11NSnwf9sZSRqBlFjBO1bIJNsx9ART_aV?usp=drive_link" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-8 py-4 bg-transparent text-primary-foreground text-base font-medium rounded-md border border-primary-foreground hover:bg-primary-foreground/10 transition-all duration-300 group"
-              >
-                <Download className="w-5 h-5" />
-                <span>Download Case Studies</span>
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </a>
-            </div>
+
             
             <div className="flex items-center justify-center gap-8 pt-6 border-t border-primary-foreground border-opacity-20">
               <div className="flex items-center gap-2">

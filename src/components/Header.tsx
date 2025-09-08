@@ -57,14 +57,7 @@ const Header = () => {
             <a href="#faq" className="text-gray-700 hover:text-purple-600 block px-3 py-2 rounded-md text-base font-medium transition-colors">
               FAQ
             </a>
-            <a
-              href="https://cal.com/pranav-mahaveer/30min"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-purple-600 text-white px-4 py-2 rounded-lg text-base font-medium hover:bg-purple-700 transition-colors w-full mt-4 block text-center"
-            >
-              Get Started
-            </a>
+
           </div>
         </div>
       )}
