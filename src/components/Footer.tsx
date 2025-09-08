@@ -20,8 +20,8 @@ const Footer = () => {
             <div className="space-y-2">
               <div className="flex items-center gap-3 text-gray-300">
                 <Mail className="w-4 h-4" />
-                <a href="mailto:contact@gameops.ai" className="hover:text-purple-400 transition-colors">
-                  contact@gameops.ai
+                <a href="mailto:Kevin@manageglobalassets.com" className="hover:text-purple-400 transition-colors">
+                Kevin@manageglobalassets.com
                 </a>
               </div>
               <div className="flex items-center gap-3 text-gray-300">
@@ -85,7 +85,7 @@ const Footer = () => {
                 </a>
               </li>
               <li>
-                <a href="https://cal.com/pranav-mahaveer/30min" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-purple-400 transition-colors">
+                <a href="mailto:Kevin@manageglobalassets.com" className="text-gray-300 hover:text-purple-400 transition-colors">
                   Contact
                 </a>
               </li>
