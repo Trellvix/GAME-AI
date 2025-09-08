@@ -112,14 +112,9 @@ const TestimonialsSection = () => {
         </div>
         
         <div className="mt-16 text-center">
-          <a 
-            href="https://cal.com/pranav-mahaveer/30min" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="btn-primary"
-          >
-            Start Your Success Story
-          </a>
+          <p className="text-lg text-muted-foreground">
+            Ready to transform your game operations? Contact us to discuss your automation needs.
+          </p>
         </div>
       </div>
     </section>

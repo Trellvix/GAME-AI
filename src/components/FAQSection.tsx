@@ -95,16 +95,8 @@ const FAQSection = () => {
                </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a 
-                  href="https://cal.com/pranav-mahaveer/30min" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
+                  href="mailto:Kevin@manageglobalassets.com" 
                   className="btn-primary"
-                >
-                  Schedule Free Consultation
-                </a>
-                <a 
-                  href="mailto:contact@gameops.ai" 
-                  className="btn-secondary"
                 >
                   Email Us Directly
                 </a>

@@ -71,20 +71,12 @@ const ROICalculatorSection = () => {
         
         <div className="mt-12 card bg-accent">
           <div className="text-center">
-            <h3 className="text-xl font-medium text-accent-foreground mb-4">
+            <h3 className="text-xl font-semibold text-foreground mb-4">
               Calculate Your Custom ROI
             </h3>
             <p className="text-sm text-muted-foreground mb-6">
-              Get a personalized ROI analysis based on your specific workflows and team size
+              Get a personalized ROI analysis based on your specific workflows and team size. Contact us to discuss your automation needs.
             </p>
-            <a 
-              href="https://cal.com/pranav-mahaveer/30min" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="btn-primary"
-            >
-              Get Your ROI Analysis
-            </a>
           </div>
         </div>
       </div>
