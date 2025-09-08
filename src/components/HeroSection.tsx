@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { ArrowRight, Zap, Shield, Users, CheckCircle, Play } from "lucide-react";
+import { Zap, Shield, Users, CheckCircle, Play } from "lucide-react";
 import Header from './Header';
 
 const HeroSection = () => {
@@ -27,19 +27,7 @@ const HeroSection = () => {
             streamline operations, and scale your business automatically. Built for growing B2B companies.
           </p>
           
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16">
-            <a 
-              href="https://cal.com/pranav-mahaveer/30min" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="btn-primary group"
-            >
-              <span>Start Free Consultation</span>
-              <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </a>
 
-          </div>
           
           {/* Trust Indicators */}
           <div className="flex flex-wrap justify-center items-center gap-8 text-sm text-muted-foreground mb-16">

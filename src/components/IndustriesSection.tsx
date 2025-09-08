@@ -80,14 +80,7 @@ const IndustriesSection = () => {
             <p className="text-sm text-muted-foreground mb-6">
               We work with businesses across all B2B verticals. Our custom approach adapts to any industry's unique requirements.
             </p>
-            <a 
-              href="https://cal.com/pranav-mahaveer/30min" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="btn-primary"
-            >
-              Discuss Your Industry
-            </a>
+
           </div>
         </div>
       </div>
